@@ -1,5 +1,3 @@
-# Configuring your table with ngTableParams
-
 ngTable is configured through the use of an `ng-table` attribute on a table element. The value of this attribute points to a scope property that represents an instance of ngTableParams. For example:
 
 In your HTML:
