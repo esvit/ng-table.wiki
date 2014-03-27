@@ -24,12 +24,12 @@ The `parameters` object should be used to define *initial* (set and forget) conf
 ### `page`
 *type: Number*, *default: 1*
 
-The page number to show
+The page number to show.
 
 ### `count`
 *type: Number*, *default: 1*
 
-The number of items to show per page
+The number of items to show per page.
 
 ### `filter`
 *type: Object*, *default: {}*
@@ -67,20 +67,48 @@ You can define an ascending sort order for the name column by setting `sorting` 
 
 ## settings
 
-
 ### `total`
-*TODO*
+*type: Number*, *default: 0*
+
+Defines the total number of items for the table. Typically this will be a reference to the length property of your data array.
 
 ### `counts`
-*TODO*
+*type: Array*, *default: [10, 25, 50, 100]*
+
+Defines the options that should be available in the "items per page" toggler. Set to an empty array to disable the toggler.
 
 ### `groupBy`
-*TODO*
+*type: String | Function*
+
+Defines table groups. You can group by field name by setting `groupBy` to a string:
+
+```
+var data = [
+  {name: "Moroni", age: 50},
+  {name: "Tiancum", age: 43}
+];
+...
+groupBy: 'name'
+```
+
+Or a computed property by setting `groupBy` to a function:
+```
+// Group by first letter of name + age
+// The item parameter is provided internally by ngTable
+groupBy: function (item) {
+  return item.name[0] + item.age;
+}
+```
+
+### `filterDelay`
+*type: Number*, *default: 750*
+
+Defines a delay (in milliseconds) between when the filters supplied in the [`filter`](#filter) parameter changes, and when the filters are applied to table data. Useful for example, when you need a keystroke delay on filters.
 
 ### `getData`
 *type: Function*
 
-Defines a method for collating the data that should be displayed in ngTable. `getData` is always supplied with 2 arguments, `$defer` and `params`, as in the following example:
+Defines a method for collating the data that should be displayed in ngTable. ngTable always calls `getData` with 2 arguments, `$defer` and `params`, as in the following example:
 
 ```
 getData: function ($defer, params) {
