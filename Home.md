@@ -1,1 +1,1 @@
-Welcome to the ng-table wiki!
+For a list of available configuration options on ngTableParams, see [Configuring your table with ngTableParams](https://github.com/esvit/ng-table/wiki/Configuring-your-table-with-ngTableParams)
