@@ -34,18 +34,34 @@ The number of items to show per page.
 ### `filter`
 *type: Object*, *default: {}*
 
-Defines filters for columns. Case insensitive. For example, given this set of data:
+Defines filters for columns. Case insensitive. For example, binding a select dropdown in your view to a filter on the table:
+
+in view
 ```
-var data = [
-  {name: "Moroni", age: 50},
-  {name: "Tiancum", age: 43}
-];
+<select name="status" ng-model="filters.status" ...>
 ```
-You can define a filter to only show rows containing a name of "Moroni" by setting `filter` to:
+
+in controller:
+
 ```
-{
-  name: "Moroni"
-}
+$scope.filters = {
+  status: ''
+};
+```
+
+in ngTableParams:
+
+```
+$scope.tableParams = new ngTableParams(
+  {
+    ...
+    // Attach filters to ng-table.
+    filter: $scope.filters
+  },
+  {
+    ...
+  }
+);
 ```
 
 ### `sorting`
