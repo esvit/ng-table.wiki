@@ -12,7 +12,7 @@ In your controller:
 $scope.tableParams = new ngTableParams(parameters, settings)
 ```
 
-When instantiating ngTableParams, the function takes two arguments: `parameters` and `settings`. Both are Objects and are detailed below.
+When instantiating ngTableParams, the function takes two arguments: `parameters` and `settings`. Both arguments are Objects whose detailed description is below.
 
 - [parameters](#parameters)
 - [settings](#settings)
