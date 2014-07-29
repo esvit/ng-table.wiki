@@ -93,6 +93,11 @@ Defines the total number of items for the table. Typically this will be a refere
 
 Defines the options that should be available in the "items per page" toggler. Set to an empty array to disable the toggler.
 
+### `defaultSort`
+*type: String*, *default: 'desc'*, *options: ['asc', 'desc']*
+
+Defines the default sort order to sort by when clicking on a sortable column that was not previously being sorted.
+
 ### `groupBy`
 *type: String | Function*
 
