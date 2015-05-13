@@ -1,4 +1,4 @@
-It is possible to customize table headers via attributes on the td element without writing complete custom headers as shown in http://bazalt-cms.com/ng-table/example/18. An example is the "header-title" attribute 
+It is possible to customize table headers via attributes on the td element without writing complete custom headers as shown in http://bazalt-cms.com/ng-table/example/18. An example is the "header-title" attribute.
 
     <table ng-table class="table">
       <tr ng-repeat="user in users">
