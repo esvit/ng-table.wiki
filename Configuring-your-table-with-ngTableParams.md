@@ -164,3 +164,24 @@ getData: function ($defer, params) {
   ...
 }
 ```
+
+To access setting parameters like `total`, you can use your variable reference like `vm.tableParams.total(value)`
+For example, to make an ajax request with ngTable:
+```
+this.tableParams = new ngTableParams(
+  {page: 1, count: 10},
+  {
+    total: 0,
+    getData: function ($defer, params) {
+      var filter = params.filter();
+      var sorting = params.sorting();
+      var count = params.count();
+      var page = params.page();
+      myService.query(page, count, filter, sorting).success(function (result) {
+        vm.tableParams.total(result.total);
+        $defer.resolve(result.data);
+      });
+    }
+  }
+);
+```
