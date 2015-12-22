@@ -10,14 +10,15 @@ It is possible to customize table headers via attributes on the td element witho
 Note the double-quote + single quote notation. Ex: `"'Name'"`
 
 Supported Attributes:
+- `filter`
+- `filter-data`
+- `groupable`
+- `header` - value can be a ng-template id. [See example](http://ng-table.com/#/formatting/demo-custom-header)
+- `header-class`
+- `header-title`
+- `ng-if`
+- `sortable`
 - `title`
 - `title-alt`
-- `sortable`
-- `header-class`
-- `filter`
-- `groupable`
-- `header`
-- `filter-data`
-- `ng-if`
 
 You can find possible attribute values in the [directive definition](https://github.com/esvit/ng-table/blob/master/dist/ng-table.js#L1717)
