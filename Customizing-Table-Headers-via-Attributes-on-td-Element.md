@@ -1,4 +1,4 @@
-It is possible to customize table headers via attributes on the td element without writing complete custom headers as shown in http://bazalt-cms.com/ng-table/example/18. An example is the "header-title" attribute.
+It is possible to customize table headers via attributes on the td element without writing complete custom headers as shown in http://ng-table.com/#/formatting/demo-custom-header. An example is the "header-title" attribute.
 
     <table ng-table class="table">
       <tr ng-repeat="user in users">
@@ -7,6 +7,17 @@ It is possible to customize table headers via attributes on the td element witho
       </tr>
     </table>
 
-Note the double-quote + single quote notation.
+Note the double-quote + single quote notation. Ex: `"'Name'"`
 
-You can find possible attribute values in the [directive definition](https://github.com/esvit/ng-table/blob/master/dist/ng-table.js#L825)
+Supported Attributes:
+- `title`
+- `title-alt`
+- `sortable`
+- `header-class`
+- `filter`
+- `groupable`
+- `header`
+- `filter-data`
+- `ng-if`
+
+You can find possible attribute values in the [directive definition](https://github.com/esvit/ng-table/blob/master/dist/ng-table.js#L1717)
