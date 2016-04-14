@@ -126,6 +126,11 @@ groupBy: function (item) {
 
 Defines a delay (in milliseconds) between when the filters supplied in the [`filter`](#filter) parameter changes, and when the filters are applied to table data. Useful for example, when you need a keystroke delay on filters.
 
+### `data`
+*type: Array*, *default: []*
+
+The initial dataset, as an array of `{colname: value}` keyed objects.
+
 ### `getData`
 *type: Function*
 
